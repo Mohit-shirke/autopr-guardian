@@ -1,0 +1,6 @@
+﻿.env
+*.key
+*_token*
+node_modules/
+*.sqlite
+.trueforge/
